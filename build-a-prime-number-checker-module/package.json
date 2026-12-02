@@ -1,0 +1,17 @@
+{
+  "name": "prime_checker",
+  "version": "1.0.0",
+  "description": "Takes a number as an argument and returns true if it is prime, or false otherwise.",
+  "keywords": [
+    "prime",
+    "check",
+    "number"
+  ],
+  "license": "MIT",
+  "author": "scendejasm",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.test.js"
+  }
+}
